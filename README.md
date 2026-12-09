@@ -9,7 +9,7 @@ A policy engine that decides whether to allow each API request. It applies rate 
 `Main.java` (trace parser and output), the Makefile and five test traces.
 
 ## Build and run
-Requires Java 21.
+Requires Java 21 and make.
 
 ```bash
 make test
